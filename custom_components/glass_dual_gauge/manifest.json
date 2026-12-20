@@ -2,6 +2,7 @@
   "domain": "glass_dual_gauge",
   "name": "Glass Dual Gauge",
   "after_dependencies": ["lovelace"],
+  "categories": ["sensors"],
   "codeowners": ["@Degederon"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
