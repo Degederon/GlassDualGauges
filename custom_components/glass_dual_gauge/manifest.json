@@ -2,7 +2,7 @@
   "domain": "glass_dual_gauge",
   "name": "Glass Dual Gauge",
   "after_dependencies": ["lovelace"],
-  "codeowners": [],
+  "codeowners": ["@Degederon"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
   "documentation": "https://github.com/Degederon/GlassDualGauges",
@@ -11,5 +11,5 @@
   "issue_tracker": "https://github.com/Degederon/GlassDualGauges/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "2.0.0"
+  "version": "2.0.1"
 }
