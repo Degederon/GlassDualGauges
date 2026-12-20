@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1
+- Ready for the HACS default list: automatic HACS and hassfest checks on every change, plus code owner and category in the integration manifest.
+- Rings: the name above the big number no longer runs into the inner ring on smaller cards. Very long names now end in "…".
+- README: one-click **Open in HACS** and **Add integration** buttons, a screenshot from a real Home Assistant, and new Privacy and Comments and feedback sections.
+
 ## 2.0.0
 - Glass Dual Gauge is now an **integration** instead of a Dashboard app. It delivers the card to your dashboards and keeps it on the current version automatically, so there's no dashboard resource to add by hand.
 - An app icon for the Marketplace and **Devices & services** (Home Assistant 2026.3 or later).

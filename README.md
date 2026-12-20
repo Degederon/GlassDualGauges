@@ -1,17 +1,22 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Degederon/GlassDualGauges/main/custom_components/glass_dual_gauge/brand/icon@2x.png" alt="Glass Dual Gauge icon" width="96">
+
 # Glass Dual Gauge
 
 **Two values on one gauge, on a frosted-glass card for Home Assistant.**
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.1%2B-18BCF2.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
-[![Version](https://img.shields.io/badge/version-2.0.0-6E56CF.svg)](https://github.com/Degederon/GlassDualGauges/blob/main/CHANGELOG.md)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.11%2B-41BDF5.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
+[![Version](https://img.shields.io/badge/version-2.0.1-6E56CF.svg)](https://github.com/Degederon/GlassDualGauges/blob/main/CHANGELOG.md)
+[![Languages](https://img.shields.io/badge/languages-JavaScript%20%7C%20Python-3FB950.svg)](https://github.com/Degederon/GlassDualGauges)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Degederon/GlassDualGauges/blob/main/LICENSE)
+
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Degederon&repository=GlassDualGauges&category=integration)
 
 </div>
 
-Beautiful design and ease of use. https://github.com/Degederon/GlassDualGauges
+Created by Degederon as a concept dashboard card application. Be sure to post your [comments and feedback](https://github.com/Degederon/GlassDualGauges/issues)!
 
 Glass Dual Gauge shows two sensors on one card: temperature and humidity, CO₂ and air quality, battery and grid power, tank level and water temperature. Pick from 13 designs, from classic glowing rings to a filling bowl of liquid, a dial with two needles or a flower that blooms. Everything is set up in the dashboard editor with colour pickers and sliders, so no YAML is needed.
 
@@ -34,7 +39,8 @@ Glass Dual Gauge shows two sensors on one card: temperature and humidity, CO₂ 
 - [Dashboard layouts](#dashboard-layouts)
 - [Moving from the Dashboard version](#moving-from-the-dashboard-version)
 - [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
+- [Privacy](#privacy)
+- [Comments and feedback](#comments-and-feedback)
 - [License](#license)
 
 ## Features
@@ -125,6 +131,12 @@ Glass Dual Gauge installs as an **integration**: a small add-on that delivers th
 
 **Using HACS (earlier versions)**
 
+The quickest way is this button. It opens Glass Dual Gauge in HACS on your own Home Assistant (if it asks for your Home Assistant address, enter it and select **Save**):
+
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Degederon&repository=GlassDualGauges&category=integration)
+
+Then select **Download**, and restart Home Assistant (see step 7 above). Or add it by hand:
+
 1. Open **HACS**, select the menu (⋮) in the top right, and choose **Custom repositories**.
 2. Paste `https://github.com/Degederon/GlassDualGauges` into **Repository**.
 3. Set **Type** (or **Category**) to **Integration**, then select **Add**.
@@ -141,13 +153,21 @@ Glass Dual Gauge installs as an **integration**: a small add-on that delivers th
 
 ### Part 2: Turn on the integration
 
-Installing downloads the files; adding the integration switches it on.
+Installing downloads the files; adding the integration switches it on. After restarting, you can select this button and then **Submit**:
+
+[![Open your Home Assistant instance and start setting up Glass Dual Gauge.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=glass_dual_gauge)
+
+Or do it by hand:
 
 1. Go to **Settings → Devices & services**.
 2. Select **+ Add integration** (bottom right).
 3. Search for **Glass Dual Gauge**, select it, then select **Submit**.
 
 To check it worked: **Glass Dual Gauge** is listed on the **Devices & services** page, with its gauge icon. The card is now added to your dashboards automatically.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Degederon/GlassDualGauges/main/docs/images/running-in-home-assistant.jpg" alt="Glass Dual Gauge running in Home Assistant: live office sensors and the demo cards in a Sections dashboard" width="100%">
+</p>
 
 ### Part 3: Refresh the page
 
@@ -417,10 +437,18 @@ When the integration starts, it removes any old Glass Dual Gauge entry from your
 | The card is small | In a Sections dashboard, drag the card's corner to make it bigger. In other layouts, raise `size`. |
 | The visual editor says it isn't available | Use the code editor for now, and update Home Assistant to a recent version. |
 
-## Contributing
+## Privacy
 
-Bug reports and ideas are welcome. When reporting a problem, include your Home Assistant version, your browser or app, and the card's YAML (from the code editor).
+- Glass Dual Gauge runs entirely inside your own Home Assistant. It reads the sensors you pick and draws them in your browser.
+- It doesn't send your data anywhere, has no accounts, no tracking and no analytics.
+- The only thing loaded from the internet is the optional aurora wallpaper used by the ready-made dashboards, which comes from GitHub. To keep everything local, save it to your `config/www` folder as described in [Part 4](#part-4-try-the-demo-dashboard). If GitHub can't be reached, the cards still load on a plain dark background.
+
+## Comments and feedback
+
+Glass Dual Gauge was created by Degederon as a concept dashboard card application, and your comments and feedback are welcome. Post them, along with bug reports and ideas, on the [Issues page](https://github.com/Degederon/GlassDualGauges/issues): select **New issue**, give it a title and describe what you saw.
+
+When reporting a problem, include your Home Assistant version, your browser or app, and the card's YAML (from the code editor).
 
 ## License
 
-Released under the [MIT License](https://github.com/Degederon/GlassDualGauges/blob/main/LICENSE).
+[MIT](LICENSE) © 2026 Degederon

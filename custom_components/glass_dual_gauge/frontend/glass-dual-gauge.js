@@ -210,8 +210,10 @@
 
   .center { position:absolute; left:0; right:0; top:0; height: calc(100% * 200 / var(--h, 200)); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; pointer-events:none; padding: 0 26%; }
   .gauge.half .center { height:100%; justify-content:flex-end; padding-bottom: 4%; }
+  /* Rings: the gauge is open at the bottom, so sit the text a little lower, clear of the inner ring. */
+  .gauge:not(.half):not([class*="meter-"]) .center { padding-top: 9%; }
   .center button { pointer-events:auto; font:inherit; color:inherit; background:none; border:0; padding: 0; cursor:pointer; -webkit-tap-highlight-color: transparent; }
-  .label { font-size: calc(3.6cqw * var(--s, 1)); letter-spacing: .14em; text-transform: uppercase; color: var(--g-dim); font-weight: 600; max-width: 100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .label { font-size: calc(3.6cqw * var(--s, 1)); letter-spacing: .12em; text-transform: uppercase; color: var(--g-dim); font-weight: 600; max-width: 82%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .big { display:flex; align-items:baseline; justify-content:center; gap: .8cqw; line-height: 1; margin: calc(1.6cqw * var(--s, 1)) 0 calc(2.2cqw * var(--s, 1)); }
   .big .v { font-size: calc(15.5cqw * var(--s, 1)); font-weight: 300; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
   .big .u { font-size: calc(5.2cqw * var(--s, 1)); color: var(--g-dim); font-weight: 500; }
