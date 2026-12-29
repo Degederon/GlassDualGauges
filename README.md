@@ -6,7 +6,7 @@
 
 **Two values on one gauge, on a frosted-glass card for Home Assistant.**
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.11%2B-41BDF5.svg?logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
 [![Version](https://img.shields.io/badge/version-2.0.2-6E56CF.svg)](https://github.com/Degederon/GlassDualGauges/blob/main/CHANGELOG.md)
 [![Languages](https://img.shields.io/badge/languages-JavaScript%20%7C%20Python-3FB950.svg)](https://github.com/Degederon/GlassDualGauges)
@@ -131,17 +131,29 @@ Glass Dual Gauge installs as an **integration**: a small add-on that delivers th
 
 **Using HACS (earlier versions)**
 
-The quickest way is this button. It opens Glass Dual Gauge in HACS on your own Home Assistant (if it asks for your Home Assistant address, enter it and select **Save**):
+Glass Dual Gauge is in the HACS default list, so you can find it with a normal search:
+
+1. Open **HACS** from the sidebar.
+2. In the search box at the top, type **Glass Dual Gauge**.
+3. Select **Glass Dual Gauge** in the results, then select **Download** (bottom right). In the box that opens, select **Download** again.
+4. Restart Home Assistant (see step 7 above).
+
+Or select this button. It opens Glass Dual Gauge in HACS on your own Home Assistant (if it asks for your Home Assistant address, enter it and select **Save**), then continue from step 3:
 
 [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Degederon&repository=GlassDualGauges&category=integration)
 
-Then select **Download**, and restart Home Assistant (see step 7 above). Or add it by hand:
+<details>
+<summary>Doesn't show up in the search? Add it as a custom repository</summary>
+
+HACS refreshes its list every few hours, so a brand-new listing can take a little while to appear. In the meantime:
 
 1. Open **HACS**, select the menu (⋮) in the top right, and choose **Custom repositories**.
 2. Paste `https://github.com/Degederon/GlassDualGauges` into **Repository**.
 3. Set **Type** (or **Category**) to **Integration**, then select **Add**.
 4. Close the dialog, search HACS for **Glass Dual Gauge**, open it and select **Download**.
 5. Restart Home Assistant, as above.
+
+</details>
 
 **Manual installation**
 
