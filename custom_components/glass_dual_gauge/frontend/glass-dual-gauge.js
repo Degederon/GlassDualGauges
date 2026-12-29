@@ -5,7 +5,7 @@
  * Single file, no build step, no dependencies.
  */
 (() => {
-  const VERSION = "2.0.1";
+  const VERSION = "2.0.2";
   const TAG = "glass-dual-gauge";
   const EDITOR_TAG = "glass-dual-gauge-editor";
   if (customElements.get(TAG)) return;
@@ -95,15 +95,16 @@
     return DEFAULT_COLORS.map((s) => ({ from: g.min + ((g.max - g.min) * s.from) / 100, color: s.color }));
   };
 
+  // Colours come from the card config, so they are escaped before they reach any markup.
   const colorAt = (g, value) => {
     const stops = colorStops(g);
-    if (stops.length === 1 || value <= stops[0].from) return stops[0].color;
+    if (stops.length === 1 || value <= stops[0].from) return esc(stops[0].color);
     let i = 0;
     while (i < stops.length - 1 && value >= stops[i + 1].from) i++;
-    if (g.color_mode !== "gradient" || i === stops.length - 1) return stops[i].color;
+    if (g.color_mode !== "gradient" || i === stops.length - 1) return esc(stops[i].color);
     const lo = stops[i];
     const hi = stops[i + 1];
-    return mix(lo.color, hi.color, (value - lo.from) / (hi.from - lo.from || 1));
+    return esc(mix(lo.color, hi.color, (value - lo.from) / (hi.from - lo.from || 1)));
   };
 
   // ------------------------------------------------------------------ config
@@ -1392,7 +1393,7 @@
         const bar = single
           ? esc(g.color)
           : stops.length > 1
-            ? `linear-gradient(90deg, ${stops.map((s, k) => (blend ? s.color : `${s.color} ${(k / stops.length) * 100}% ${((k + 1) / stops.length) * 100}%`)).join(", ")})`
+            ? `linear-gradient(90deg, ${stops.map((s, k) => (blend ? esc(s.color) : `${esc(s.color)} ${(k / stops.length) * 100}% ${((k + 1) / stops.length) * 100}%`)).join(", ")})`
             : esc(stops[0].color);
         const singleUI = `
           <div class="gdg-row"><input type="color" data-act="single" value="${toHex(g.color || stops[0].color)}" aria-label="${esc(ring)} colour"><code>${esc(toHex(g.color || stops[0].color))}</code></div>

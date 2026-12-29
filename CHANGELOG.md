@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2
+- Security: gauge colours from the card settings (`color` and `colors`) are now escaped before they are drawn, in every style and in the editor's colour bar. A colour containing quotes or tags could previously add its own markup to the dashboard. Normal colours look exactly the same.
+- Removed compiled Python files (`__pycache__`) that were accidentally included, and added them to `.gitignore` so they can't be included again.
+
 ## 2.0.1
 - Ready for the HACS default list: automatic HACS and hassfest checks on every change, plus code owner and category in the integration manifest.
 - Rings: the name above the big number no longer runs into the inner ring on smaller cards. Very long names now end in "…".
